@@ -1,11 +1,11 @@
 {
 	"version": 1,
-	"updated": "2026-10-05",
+	"updated": "2026-11-28",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
 			"name": "Welcome to Bolero",
-			"category": "Accueil",
+			"category": "welcome",
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_to_Bolero.mp3",
 			"duration": 8.59425,
 			"sizeBytes": 154446
@@ -13,10 +13,26 @@
 		{
 			"id": "welcome_to_the_swift",
 			"name": "Welcome to the Swift",
-			"category": "Accueil",
+			"category": "welcome",
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_to_the_swift.mp3",
 			"duration": 3.866063,
 			"sizeBytes": 78795
+		},
+		{
+			"id": "golf_gti_oliver",
+			"name": "Golf GTI Oliver",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Golf%20GTI%20Oliver.mp3",
+			"duration": 4.832625,
+			"sizeBytes": 94259
+		},
+		{
+			"id": "welcome_to_audi_airlines",
+			"name": "Welcome to Audi Airlines",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome%20to%20audi%20airlines.mp3",
+			"duration": 4.205688,
+			"sizeBytes": 84228
 		}
 	]
 }
