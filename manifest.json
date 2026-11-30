@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updated": "2026-11-28",
+	"updated": "2026-11-30",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
@@ -33,6 +33,14 @@
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome%20to%20audi%20airlines.mp3",
 			"duration": 4.205688,
 			"sizeBytes": 84228
+		},
+		{
+			"id": "welcome_angelique",
+			"name": "Welcome Angelique",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_angelique.mp3",
+			"duration": 5.328938,
+			"sizeBytes": 102200
 		}
 	]
 }
