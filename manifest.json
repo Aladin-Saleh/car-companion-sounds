@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updated": "2026-11-30",
+	"updated": "2026-12-01",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
@@ -41,6 +41,14 @@
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_angelique.mp3",
 			"duration": 5.328938,
 			"sizeBytes": 102200
+		},
+		{
+			"id": "welcome_angelique_female_voice",
+			"name": "Welcome Angelique (Female Voice)",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_angelique_female_voice.mp3",
+			"duration": 5.720813,
+			"sizeBytes": 108470
 		}
 	]
 }
