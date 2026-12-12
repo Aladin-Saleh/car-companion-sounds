@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updated": "2026-12-01",
+	"updated": "2026-12-12",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
@@ -49,6 +49,30 @@
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_angelique_female_voice.mp3",
 			"duration": 5.720813,
 			"sizeBytes": 108470
+		},
+		{
+			"id": "welcome_mohak",
+			"name": "Welcome Mohak",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Wekcom_mohak.mp3",
+			"duration": 4.127313,
+			"sizeBytes": 82974
+		},
+		{
+			"id": "welcome_back_someone",
+			"name": "Welcome Back Someone",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_back_somone.mp3",
+			"duration": 3.395875,
+			"sizeBytes": 71271
+		},
+		{
+			"id": "welcome_to_volkswagen_airwaves",
+			"name": "Welcome to Volkswagen Airwaves",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_volkswagen_airwaves.mp3",
+			"duration": 4.048938,
+			"sizeBytes": 81720
 		}
 	]
 }
