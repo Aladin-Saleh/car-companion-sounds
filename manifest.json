@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updated": "2026-12-12",
+	"updated": "2026-12-31",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
@@ -73,6 +73,78 @@
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_volkswagen_airwaves.mp3",
 			"duration": 4.048938,
 			"sizeBytes": 81720
+		},
+		{
+			"id": "welcome_to_mahindra_xuv",
+			"name": "Welcome to Mahindra XUV",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_Mahindra_XUV.mp3",
+			"duration": 8.359125,
+			"sizeBytes": 150683
+		},
+		{
+			"id": "welcome_powerful",
+			"name": "Welcome Powerful",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_powerful.mp3",
+			"duration": 5.485688,
+			"sizeBytes": 104708
+		},
+		{
+			"id": "welcome_to_suzuki_airlines",
+			"name": "Welcome to Suzuki Airlines",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_suzuki_airlines.mp3",
+			"duration": 4.362438,
+			"sizeBytes": 86736
+		},
+		{
+			"id": "welcome_to_tata_airlines",
+			"name": "Welcome to Tata Airlines",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_tata_airlines.mp3",
+			"duration": 3.631000,
+			"sizeBytes": 75033
+		},
+		{
+			"id": "welcome_to_honda_airlines",
+			"name": "Welcome to Honda Airlines",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_honda_airlines.mp3",
+			"duration": 2.925688,
+			"sizeBytes": 63748
+		},
+		{
+			"id": "welcome_back_sir",
+			"name": "Welcome Back Sir",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/welcome_back_sir.mp3",
+			"duration": 2.586063,
+			"sizeBytes": 58314
+		},
+		{
+			"id": "welcome_to_scorpio_n",
+			"name": "Welcome to Scorpio N",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_scorpio_N.mp3",
+			"duration": 2.690563,
+			"sizeBytes": 59986
+		},
+		{
+			"id": "bienvenidos_a_cupra",
+			"name": "Bienvenidos a Cupra",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Bienvenidos_a_cupra.mp3",
+			"duration": 3.552625,
+			"sizeBytes": 73779
+		},
+		{
+			"id": "welcome_to_create_airline",
+			"name": "Welcome to Create Airline",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_create_airline.mp3",
+			"duration": 2.429375,
+			"sizeBytes": 55807
 		}
 	]
 }
