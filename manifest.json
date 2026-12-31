@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"updated": "2026-12-31",
+	"updated": "2027-01-02",
 	"sounds": [
 		{
 			"id": "welcome_to_bolero",
@@ -145,6 +145,14 @@
 			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_create_airline.mp3",
 			"duration": 2.429375,
 			"sizeBytes": 55807
+		},
+		{
+			"id": "welcome_to_alpha_romeo",
+			"name": "Welcome to Alpha Romeo",
+			"category": "welcome",
+			"url": "https://cdn.jsdelivr.net/gh/Aladin-Saleh/car-companion-sounds@main/sounds/Welcome_to_alpha_romeo.mp3",
+			"duration": 3.709375,
+			"sizeBytes": 76287
 		}
 	]
 }
